@@ -1,0 +1,14 @@
+{
+  "name": "yoga-pose-recognition",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && nodemon server.js",
+    "start:ml": "cd ml_model && python3 server.py",
+    "start": "concurrently \"npm run start:frontend\" \"npm run start:backend\" \"npm run start:ml\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
